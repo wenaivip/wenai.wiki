@@ -1,3 +1,5 @@
+**文爱社区 - 最新地址发布页**
+### 
 **建议Ctrl + D收藏本页面，最新地址即在本页更新，永远找到回家路！**
 
 **[社区最新地址一点击此处](https://bbs.qwenai.com/) [https://bbs.qwenai.com/](https://bbs.qwenai.com/)**
