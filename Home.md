@@ -4,7 +4,7 @@
 
 ***
 
-**[社区最新地址一点击此处](https://bbs.wenai.co/) [https://bbs.qwenai.com/](https://bbs.wenai.co/)**
+**[社区最新地址一点击此处](https://bbs.wenai.co/) [https://bbs.wenai.co/](https://bbs.wenai.co/)**
 
 **[社区最新地址二点击此处](https://bbs.wenai.icu/) [https://bbs.wenai.icu/](https://bbs.wenai.icu/)**
 
