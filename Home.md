@@ -4,11 +4,11 @@
 
 ***
 
-**[社区最新地址一点击此处](https://bbs.wenai.xyz/) >>> [bbs.wenai.xyz](https://bbs.wenai.xyz/)**
+**[社区最新地址一点击](https://bbs.wenai.xyz/) >>> [bbs.wenai.xyz](https://bbs.wenai.xyz/)**
 
-**[社区最新地址二点击此处](https://bbs.wenai.vip/) >>> [bbs.wenai.vip](https://bbs.wenai.vip/)**
+**[社区最新地址二点击](https://bbs.wenai.vip/) >>> [bbs.wenai.vip](https://bbs.wenai.vip/)**
 
-**[社区最新地址三点击此处](https://bbs.wenai.fun/) >>> [bbs.wenai.fun](https://bbs.wenai.fun/)**
+**[社区最新地址三点击](https://bbs.wenai.fun/) >>> [bbs.wenai.fun](https://bbs.wenai.fun/)**
 
 ***
 
